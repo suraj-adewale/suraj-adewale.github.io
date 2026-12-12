@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suraju A. Sadeeq — Computational Genomics &amp; Statistical Machine Learning</title>
-<meta name="description" content="Suraju A. Sadeeq is a computational biologist and statistician working in computational genomics, statistical genetics, and machine learning at biobank scale. Ph.D. expected December 2026, University of Colorado Anschutz Medical Campus.">
+<meta name="description" content="Suraju A. Sadeeq is a computational biologist and statistician working in computational genomics, statistical genetics, and machine learning at biobank scale. Ph.D. defense January 2027, University of Colorado Anschutz Medical Campus. Available February 2027.">
 <meta name="author" content="Suraju A. Sadeeq">
 <meta property="og:title" content="Suraju A. Sadeeq — Computational Genomics &amp; Statistical Machine Learning">
-<meta property="og:description" content="Computational genomics, statistical methods, and machine learning at biobank scale. First author of PONG 2.0 (Human Molecular Genetics, 2026).">
+<meta property="og:description" content="Computational genomics, statistical methods, and machine learning at biobank scale. First author of PONG 2.0 (Human Molecular Genetics, 2026). Work presented at NeurIPS 2026.">
 <meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -161,7 +161,7 @@ footer a{color:var(--ink-faint)}
       <div class="avatar"><img src="https://avatars.githubusercontent.com/u/33229310?v=4" alt="Suraju A. Sadeeq"></div>
       <h1>Suraju A. Sadeeq</h1>
       <p class="role">Computational Genomics · Statistical &amp; Machine Learning Methods</p>
-      <p class="org">Doctoral Researcher · Ph.D. expected Dec 2026<br>University of Colorado Anschutz Medical Campus</p>
+      <p class="org">Doctoral Researcher · Ph.D. defense January 2027<br>University of Colorado Anschutz Medical Campus<br><span style="color:var(--coral)">Available February 2027</span></p>
 
       <ul class="links">
         <li><a href="mailto:suraju.sadeeq@cuanschutz.edu">Email</a></li>
@@ -192,6 +192,7 @@ footer a{color:var(--ink-faint)}
         <p class="lede">I build computational and statistical methods for human genomics — and I care that they work for the populations genomics has left out.</p>
         <p>My doctoral research investigates how polymorphic natural killer cell receptors shape multiple sclerosis. The KIR genes are among the most variable in the genome and their structural complexity has kept them out of reach of genome-wide studies; I wrote <a href="https://doi.org/10.1093/hmg/ddag075">PONG 2.0</a> to recover KIR alleles from the SNP data biobanks already hold.</p>
         <p>I trained first as a statistician (B.Sc., M.Sc.) and taught probability and statistics for six years.</p>
+        <p style="border-left:3px solid var(--coral);padding-left:.9rem"><strong>I defend in January 2027 and am seeking scientist roles in industry</strong> — computational biology, machine learning, and statistical genetics. Available from February 2027.</p>
         <ul class="tags">
           <li>Computational genomics</li><li>Computational biology</li><li>Statistical genetics</li>
           <li>Machine learning</li><li>Statistical modeling</li><li>Genotype imputation</li>
@@ -214,6 +215,18 @@ footer a{color:var(--ink-faint)}
             <h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11601405/">Uncovering hidden gene–trait patterns through biclustering analysis of the UK Biobank</a></h3>
             <p class="authors">Pividori M, <b>Sadeeq S</b>, Krishnan A, Stranger BE, Gignoux C</p>
             <p class="venue">bioRxiv · 2024 · 2024.11.08.622657 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11601405/">PMC11601405</a></p>
+          </li>
+
+          <li class="pub">
+            <h3><a href="https://arxiv.org/abs/2603.23678">PLACID: Privacy-preserving large language models for acronym clinical inference and disambiguation</a><span class="badge">NeurIPS 2026</span></h3>
+            <p class="authors">Aithal MB, Kotz A, <b>Sadeeq SA</b>, Mitchell J</p>
+            <p class="venue">Presented at <em>NeurIPS</em>, Atlanta · 2026 · <a href="https://arxiv.org/abs/2603.23678">arXiv:2603.23678</a> · under review, AMIA Annual Symposium</p>
+          </li>
+
+          <li class="pub">
+            <h3>Peptide selectivity of the killer cell immunoglobulin-like receptors</h3>
+            <p class="authors"><b>Sadeeq SA</b>, Norman PJ</p>
+            <p class="venue">Invited review · <em>International Immunology</em> · in revision</p>
           </li>
 
           <li class="pub">
@@ -251,14 +264,14 @@ footer a{color:var(--ink-faint)}
           <li class="proj">
             <h3><a href="https://github.com/NormanLabUCD/PONG2">PONG 2.0</a></h3>
             <p class="kind">Research software · 2026</p>
-            <p>Imputes high-resolution KIR genotypes from SNP-array data using pre-trained multi-ancestry models. 92–99% accuracy, validated against targeted sequencing. Open source, GPL-3.0.</p>
+            <p>Imputes high-resolution KIR genotypes from SNP-array data using pre-trained multi-ancestry models. Validated against targeted capture sequencing in 267 independent samples at 92.1–97.7% per-locus concordance, benchmarked in over 8,000 individuals, with accuracy reported for five ancestry groups separately. Open source, GPL-3.0.</p>
             <ul class="stack"><li>R</li><li>C++ / Rcpp</li><li>Shell</li><li>PLINK2</li></ul>
           </li>
 
           <li class="proj">
             <h3><a href="https://github.com/suraj-adewale/kir-phla-fusion">kir-phla-fusion</a></h3>
             <p class="kind">Research code · 2026</p>
-            <p>Deep learning pipeline predicting KIR-HLA-peptide binding strength. ESM-2 embeddings with concatenation fusion to preserve receptor and ligand chain identity, trained on 3,321 binding measurements curated from primary tabulated sources. Beats both the prior published model's averaging approach and a biochemical baseline under leave-one-receptor-out cross-validation.</p>
+            <p>Deep learning pipeline predicting KIR-HLA-peptide binding strength. ESM-2 embeddings with concatenation fusion to preserve receptor and ligand chain identity, trained on 3,321 binding measurements curated from primary sources reported under differing assay conditions. Under leave-one-receptor-family-out cross-validation, concatenation reaches R² = 0.30, against 0.23 for averaging and −0.15 for a biochemical-property baseline.</p>
             <ul class="stack"><li>PyTorch</li><li>ESM-2</li><li>HuggingFace</li><li>Python</li><li>SLURM</li></ul>
           </li>
 
@@ -274,6 +287,20 @@ footer a{color:var(--ink-faint)}
             <p class="kind">Research code · contributor</p>
             <p>Biclustering of transcriptome-wide association results from PhenomeXcan, grouping genes and traits together to surface overlapping patterns that global clustering misses.</p>
             <ul class="stack"><li>Python</li><li>Jupyter</li><li>pytask</li><li>conda-lock</li><li>TWAS</li></ul>
+          </li>
+
+          <li class="proj">
+            <h3><a href="https://arxiv.org/abs/2603.23678">PLACID</a></h3>
+            <p class="kind">Research code · 2026 · NeurIPS</p>
+            <p>A routed cascade of on-device language models for resolving abbreviations in clinical notes, keeping text on the device. Stage-wise evaluation located the failing step — detection at 0.99, expansion at 0.66 — which routing to biomedically pretrained models raised to 0.81.</p>
+            <ul class="stack"><li>MLX</li><li>MedGemma</li><li>BioMistral</li><li>Python</li><li>HuggingFace</li></ul>
+          </li>
+
+          <li class="proj">
+            <h3>KIR3DL3–B7-H7 complex modelling</h3>
+            <p class="kind">Structural prediction · 2025</p>
+            <p>AlphaFold2 multimer modelling of the inhibitory receptor KIR3DL3 bound to B7-H7 (HHLA2), a checkpoint ligand expressed on solid tumours, with characterisation of the predicted interface to identify contact residues.</p>
+            <ul class="stack"><li>AlphaFold2</li><li>PyMOL</li><li>Python</li><li>GPU/HPC</li></ul>
           </li>
 
           <li class="proj">
@@ -303,10 +330,12 @@ footer a{color:var(--ink-faint)}
             <p class="when mono">August 2022 – Present</p>
             <p>Lead investigator on the role of polymorphic KIR in multiple sclerosis.</p>
             <ul>
-              <li>Wrote PONG 2.0 — an R package with C++ acceleration. 92–99% accuracy across five ancestry groups, validated in 267 independent samples, benchmarked in over 8,000 individuals.</li>
+              <li>Wrote PONG 2.0 — an R package with C++ acceleration, released on CRAN. Validated against targeted capture sequencing in 267 independent samples at 92.1–97.7% per-locus concordance, benchmarked in over 8,000 individuals, with accuracy reported for each of five ancestry groups separately.</li>
               <li>Testing KIR–HLA receptor–ligand combinations for association with multiple sclerosis in the NIH <em>All of Us</em> Research Program (Controlled Tier CDR v9), pairing existing HLA genotypes with PONG 2.0-imputed KIR genotypes across an ancestrally diverse cohort.</li>
               <li>Modelled gene–environment interactions on polygenic risk scores in REGARDS (30,239 participants, multi-ancestry).</li>
-              <li>Built simulation pipelines to evaluate deep generative models for RNA-seq deconvolution.</li>
+              <li>Built simulation pipelines to evaluate deep generative models for RNA-seq deconvolution, generating synthetic mixtures at defined proportions as the reference standard and adding a residual diagnostic for cell types absent from the reference.</li>
+              <li>Designed and ran the evaluation for PLACID, a routed cascade of on-device language models for clinical text, presented at NeurIPS 2026. Stage-wise measurement located the failing component where the end-to-end score did not.</li>
+              <li>Modelled the KIR3DL3–B7-H7 complex with AlphaFold2 multimer and characterised the predicted binding interface.</li>
               <li>Mentor scholars in PATHways in Genomic Data Science (PATH-GDS) and PATH-GREU — NIH-funded programs training MS statistics students for genomic data science careers.</li>
             </ul>
           </li>
@@ -349,7 +378,7 @@ footer a{color:var(--ink-faint)}
           <li class="now">
             <h3>Ph.D., Human Medical Genetics and Genomics</h3>
             <p class="where">University of Colorado Anschutz Medical Campus</p>
-            <p class="when mono">Expected December 2026</p>
+            <p class="when mono">Defense January 2027</p>
             <p>Mentors: Dr. Paul Norman and Dr. Christopher Gignoux.</p>
           </li>
           <li>
@@ -374,7 +403,7 @@ footer a{color:var(--ink-faint)}
           </div>
           <div class="skill">
             <h3>Machine learning</h3>
-            <p>Supervised prediction and ensemble methods · cross-validation and benchmarking · clustering, matrix factorization, biclustering · deep learning with PyTorch and TensorFlow · evaluation of deep generative and language models</p>
+            <p>Supervised prediction and ensemble methods · benchmark construction and leakage-controlled validation (leave-one-group-out, out-of-distribution, permutation controls) · calibration and uncertainty (ECE, Brier) · clustering, matrix factorization, biclustering · deep learning with PyTorch and TensorFlow · protein language models (ESM-2) · evaluation of deep generative and large language models</p>
           </div>
           <div class="skill">
             <h3>Computational genomics</h3>
@@ -390,7 +419,7 @@ footer a{color:var(--ink-faint)}
       <section id="talks">
         <div class="head"><h2>Talks &amp; Service</h2><div class="bar"></div></div>
         <ul class="tl">
-          <li><h3>Conference presentations</h3><p>ASHI, Orlando (2025) · European Federation for Immunogenetics, Prague (2025) · KIR Polymorphism Workshop, Colorado (2025) · ASHG, Denver (2024)</p></li>
+          <li><h3>Conference presentations</h3><p>NeurIPS, Atlanta (2026) · ASHI, Orlando (2025) · European Federation for Immunogenetics, Prague (2025) · KIR Polymorphism Workshop, Colorado (2025) · ASHG, Denver (2024)</p></li>
           <li><h3>Peer review</h3><p><em>Scientific Reports</em> (Springer Nature), 2025 · American Society for Histocompatibility and Immunogenetics (2025) · University of Denver RaCAS (2025)</p></li>
           <li><h3>Training</h3><p>ASHI Educational Workshop, Austin (2026) — ACHI-approved, 12.75 contact hours · Computational Genomics Summer Institute, UCLA (2024).</p></li>
           <li><h3>Mentoring</h3><p>PATHways in Genomic Data Science (PATH-GDS) and PATH-GREU, University of Colorado · Clear Direction Mentoring — career development for STEM professionals.</p></li>
